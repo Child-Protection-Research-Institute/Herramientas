@@ -1,0 +1,25 @@
+El CPRI Intelligence Scanner es una plataforma técnica diseñada para la gestión de inteligencia de fuentes abiertas (OSINT). 
+Su propósito central es optimizar la capacidad de investigación en entornos digitales complejos, automatizando la recolección de datos y aplicando filtros lógicos para identificar indicadores 
+de riesgo específicos dentro de plataformas de compraventa de artículos.
+
+Núcleo de Funcionamiento
+La herramienta no opera bajo modelos generativos, sino mediante procesamiento lógico determinista. El sistema sigue una metodología de "embudo":
+
+Ingesta de Datos: Capta información de diversas fuentes públicas de forma estructurada.
+
+Filtrado de Exclusión: Aplica reglas de descarte automático para eliminar categorías de anuncios que no son objeto de la investigación.
+
+Análisis por Umbrales: Evalúa el contenido mediante un motor de variables críticas. Solo cuando un anuncio supera 
+un umbral de coincidencia preestablecido, el sistema lo etiqueta como "Hallazgo de Interés".
+
+Vault de Evidencia: Estructura los hallazgos en registros auditables, preservando los datos básicos para que el investigador humano proceda con el análisis final.
+
+Principios de Operación
+Neutralidad Técnica: La herramienta actúa exclusivamente como un recolector y estructurador de información, eliminando interpretaciones subjetivas.
+
+Trazabilidad: Todo registro generado incluye marcas de tiempo y métricas de relevancia, facilitando la auditoría del proceso investigativo.
+
+Aplicabilidad
+La plataforma permite escalar la investigación sin saturar al analista con información irrelevante, permitiendo monitorear grandes volúmenes de anuncios con una precisión adaptada a
+los objetivos específicos de seguridad pública y protección infantil.
+
